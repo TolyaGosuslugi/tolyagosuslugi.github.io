@@ -1,27 +1,20 @@
 <div class="donate">
     <ul class="donate__list">
+        {{range .Donate}}
         <li>
-            <div class="content__title">DonationAlerts</div>
-            <div class="content__text"><a href="https://www.donationalerts.com/r/tolyagosuslugi" target="_blank">https://www.donationalerts.com/r/tolyagosuslugi</a></div>
+            {{range .Titles}}
+            <div class="content__title">{{.}}</div>
+            {{end}}
+            
+            {{range .Links}}
+            <div class="content__text"><a href="{{.}}" target="_blank">{{.}}</a></div>
+            {{end}}
+            
+            {{range .Addresses}}
+            <div class="content__text copy">{{.}}</div>
+            {{end}}
         </li>
-
-        <li>
-            <div class="content__title">Litecoin</div>
-            <div class="content__text copy">ltc1qvhp0czgdyxlgj63uqa4x7zlem9y2vs7x7vuw54</div>
-        </li>
-
-        <li>
-            <div class="content__title">GRAM (Ton)</div>
-            <div class="content__text copy">UQADLaI_KqawV3Y8yfXZJXTR1cI---zLH_U_GRm8UWQlvjV8</div>
-            <div class="content__text copy">UQDWO3EfVfCS9OGenZdQEaoV9OIrwolXXMxG4lFJdP5hJMWr</div>
-        </li>
-
-        <li>
-            <div class="content__title">Ethereum (ERC20)</div>
-            <div class="content__title">USDT (BEP20 / ERC20)</div>
-            <div class="content__text copy">0x1c9375cdd26a33d283278f6196ac986d60fafd0f</div>
-        </li>
-
+        {{end}}
         <!-- ааа крипта крипта крипта много крипты -->
     </ul>
 </div>

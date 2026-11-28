@@ -46,16 +46,16 @@ func main() {
 			"Title": "home",
 			"AvatarNum": random,
 			"Friends": []List{
-				{ Name: "lumihepott", Link: "https://lumi.hepott.moe", Pfp: "https://lumi.hepott.moe/img/lumihepott.webp" },
+				{ Name: "lumihepott", Link: "https://lumi.hepott.moe", Pfp: "https://lumi.hepott.moe/img/pfp.webp" },
 				{ Name: "Meltude", Link: "https://meltu.de", Pfp: "https://meltu.de/img/root/pfp.webp" },
 				{ Name: "alloc4tor", Link: "https://allocator.pages.gay", Pfp: "https://allocator.pages.gay/img/avatar.webp" },
 				{ Name: "OctoBanon", Link: "https://octobanon.com", Pfp: "https://avatars.githubusercontent.com/u/82901151" },
 				{ Name: "ShadowCj", Link: "https://shadowcj.site", Pfp: "https://avatars.githubusercontent.com/u/155315982" },
 			},
 			"Banners": []List{
-				{ Link: "https://lumi.hepott.moe", Pfp: "https://lumi.hepott.moe/img/lumihepott_badge.webp" },
+				{ Link: "https://lumi.hepott.moe", Pfp: "https://lumi.hepott.moe/img/88x31.webp" },
 				{ Link: "https://meltu.de", Pfp: "https://meltu.de/img/root/MeltingAsh.webp" },
-				{ Link: "https://tolya1337.ru", Pfp: "https://tolya1337.ru/img/88x31.webp" },
+				{ Link: "https://tolya1337.ru", Pfp: "https://tolya1337.ru/img/88x31-previous.webp" },
 				{ Link: "https://salfetkk.fun", Pfp: "https://salfetkk.fun/88x31.png" },
 				{ Link: "https://hirasawa.ru", Pfp: "https://hirasawa.ru/img/88x31.gif" },
 			},
@@ -71,8 +71,20 @@ func main() {
 
 	// donate
 	app.Get("/donate", func(c fiber.Ctx) error {
+		type List struct {
+			Titles    []string
+			Links     []string
+			Addresses []string
+		}
+		
 		return c.Render("donate", fiber.Map{
 			"Title": "donate",
+			"Donate": []List{
+				{ Titles: []string{"DonationAlerts"}, Links: []string{"https://dalink.to/tolyagosuslugi"} },
+				{ Titles: []string{"Litecoin"}, Addresses: []string{"ltc1qvhp0czgdyxlgj63uqa4x7zlem9y2vs7x7vuw54"} },
+				{ Titles: []string{"GRAM (Ton)"}, Addresses: []string{"UQADLaI_KqawV3Y8yfXZJXTR1cI---zLH_U_GRm8UWQlvjV8", "UQDWO3EfVfCS9OGenZdQEaoV9OIrwolXXMxG4lFJdP5hJMWr"} },
+				{ Titles: []string{"Ethereum (ERC20)", "USDT (BEP20 / ERC20)"}, Addresses: []string{"0x1c9375cdd26a33d283278f6196ac986d60fafd0f"} },
+			},
 		}, "layouts/main")
 	})
 
