@@ -72,7 +72,7 @@ func main() {
 	// donate
 	app.Get("/donate", func(c fiber.Ctx) error {
 		type List struct {
-			Titles    []string
+			Title     string
 			Links     []string
 			Addresses []string
 		}
@@ -80,10 +80,10 @@ func main() {
 		return c.Render("donate", fiber.Map{
 			"Title": "donate",
 			"Donate": []List{
-				{ Titles: []string{"DonationAlerts"}, Links: []string{"https://dalink.to/tolyagosuslugi"} },
-				{ Titles: []string{"Litecoin"}, Addresses: []string{"ltc1qvhp0czgdyxlgj63uqa4x7zlem9y2vs7x7vuw54"} },
-				{ Titles: []string{"GRAM (Ton)"}, Addresses: []string{"UQADLaI_KqawV3Y8yfXZJXTR1cI---zLH_U_GRm8UWQlvjV8", "UQDWO3EfVfCS9OGenZdQEaoV9OIrwolXXMxG4lFJdP5hJMWr"} },
-				{ Titles: []string{"Ethereum (ERC20)", "USDT (BEP20 / ERC20)"}, Addresses: []string{"0x1c9375cdd26a33d283278f6196ac986d60fafd0f"} },
+				{ Title: "DonationAlerts", Links: []string{"https://dalink.to/tolyagosuslugi"} },
+				{ Title: "Litecoin", Addresses: []string{"ltc1qvhp0czgdyxlgj63uqa4x7zlem9y2vs7x7vuw54"} },
+				{ Title: "GRAM (Ton)", Addresses: []string{"UQADLaI_KqawV3Y8yfXZJXTR1cI---zLH_U_GRm8UWQlvjV8", "UQDWO3EfVfCS9OGenZdQEaoV9OIrwolXXMxG4lFJdP5hJMWr"} },
+				{ Title: "USDT (BEP20 / ERC20)", Addresses: []string{"0x1c9375cdd26a33d283278f6196ac986d60fafd0f"} },
 			},
 		}, "layouts/main")
 	})

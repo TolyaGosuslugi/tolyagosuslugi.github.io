@@ -2,9 +2,7 @@
     <ul class="donate__list">
         {{range .Donate}}
         <li>
-            {{range .Titles}}
-            <div class="content__title">{{.}}</div>
-            {{end}}
+            <div class="content__title">{{.Title}}</div>
             
             {{range .Links}}
             <div class="content__text"><a href="{{.}}" target="_blank">{{.}}</a></div>
