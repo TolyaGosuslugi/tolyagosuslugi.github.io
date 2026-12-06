@@ -4,6 +4,10 @@
     justify-content: space-around;
 }
 
+.webring + .webring {
+    padding-top: 0;
+}
+
 .webring__item {
     font-size: 20px
 }

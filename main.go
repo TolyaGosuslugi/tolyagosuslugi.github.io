@@ -53,9 +53,9 @@ func main() {
 				{ Name: "ShadowCj", Link: "https://shadowcj.site", Pfp: "https://avatars.githubusercontent.com/u/155315982" },
 			},
 			"Banners": []List{
-				{ Link: "https://lumi.hepott.moe", Pfp: "https://lumi.hepott.moe/img/88x31.webp" },
+				{ Link: "https://tolya1337.ru", Pfp: "https://tolya1337.ru/img/88x31.webp" },
 				{ Link: "https://meltu.de", Pfp: "https://meltu.de/img/root/MeltingAsh.webp" },
-				{ Link: "https://tolya1337.ru", Pfp: "https://tolya1337.ru/img/88x31-previous.webp" },
+				{ Link: "https://lumi.hepott.moe", Pfp: "https://lumi.hepott.moe/img/88x31.webp" },
 				{ Link: "https://salfetkk.fun", Pfp: "https://salfetkk.fun/88x31.png" },
 				{ Link: "https://hirasawa.ru", Pfp: "https://hirasawa.ru/img/88x31.gif" },
 			},
